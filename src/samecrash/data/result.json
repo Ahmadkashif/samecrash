@@ -1,0 +1,367 @@
+{
+ "programs": {
+  "libtiff__tiffcp": {
+   "reports": 1563,
+   "unreadable": 0,
+   "bugs": 6,
+   "kinds_of_call_list": 9,
+   "samecrash": {
+    "right": 0.679,
+    "found": 0.985,
+    "both": 0.804,
+    "piles": 5,
+    "bugs": 6
+   },
+   "top_cleaned": {
+    "right": 0.721,
+    "found": 0.985,
+    "both": 0.832,
+    "piles": 6,
+    "bugs": 6
+   },
+   "kind_and_top_cleaned": {
+    "right": 0.721,
+    "found": 0.985,
+    "both": 0.832,
+    "piles": 6,
+    "bugs": 6
+   },
+   "top_as_printed": {
+    "right": 0.721,
+    "found": 0.985,
+    "both": 0.832,
+    "piles": 6,
+    "bugs": 6
+   },
+   "top3_as_printed": {
+    "right": 0.789,
+    "found": 0.829,
+    "both": 0.809,
+    "piles": 7,
+    "bugs": 6
+   }
+  },
+  "libxml2__libxml2_xml_read_memory_fuzzer": {
+   "reports": 300,
+   "unreadable": 0,
+   "bugs": 1,
+   "kinds_of_call_list": 31,
+   "samecrash": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top_cleaned": {
+    "right": 1.0,
+    "found": 0.726,
+    "both": 0.841,
+    "piles": 2,
+    "bugs": 1
+   },
+   "kind_and_top_cleaned": {
+    "right": 1.0,
+    "found": 0.726,
+    "both": 0.841,
+    "piles": 2,
+    "bugs": 1
+   },
+   "top_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top3_as_printed": {
+    "right": 1.0,
+    "found": 0.525,
+    "both": 0.689,
+    "piles": 3,
+    "bugs": 1
+   }
+  },
+  "libxml2__xmllint": {
+   "reports": 1256,
+   "unreadable": 0,
+   "bugs": 8,
+   "kinds_of_call_list": 213,
+   "samecrash": {
+    "right": 0.719,
+    "found": 0.784,
+    "both": 0.75,
+    "piles": 17,
+    "bugs": 8
+   },
+   "top_cleaned": {
+    "right": 0.719,
+    "found": 0.784,
+    "both": 0.75,
+    "piles": 18,
+    "bugs": 8
+   },
+   "kind_and_top_cleaned": {
+    "right": 0.656,
+    "found": 0.582,
+    "both": 0.617,
+    "piles": 23,
+    "bugs": 8
+   },
+   "top_as_printed": {
+    "right": 0.719,
+    "found": 0.784,
+    "both": 0.75,
+    "piles": 19,
+    "bugs": 8
+   },
+   "top3_as_printed": {
+    "right": 0.72,
+    "found": 0.783,
+    "both": 0.75,
+    "piles": 24,
+    "bugs": 8
+   }
+  },
+  "openssl__client": {
+   "reports": 300,
+   "unreadable": 0,
+   "bugs": 1,
+   "kinds_of_call_list": 1,
+   "samecrash": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "kind_and_top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top3_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   }
+  },
+  "poppler__pdfimages": {
+   "reports": 1200,
+   "unreadable": 0,
+   "bugs": 4,
+   "kinds_of_call_list": 7,
+   "samecrash": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 4,
+    "bugs": 4
+   },
+   "top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 4,
+    "bugs": 4
+   },
+   "kind_and_top_cleaned": {
+    "right": 1.0,
+    "found": 0.929,
+    "both": 0.963,
+    "piles": 5,
+    "bugs": 4
+   },
+   "top_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 4,
+    "bugs": 4
+   },
+   "top3_as_printed": {
+    "right": 1.0,
+    "found": 0.856,
+    "both": 0.922,
+    "piles": 6,
+    "bugs": 4
+   }
+  },
+  "poppler__pdftoppm": {
+   "reports": 900,
+   "unreadable": 0,
+   "bugs": 3,
+   "kinds_of_call_list": 4,
+   "samecrash": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 3,
+    "bugs": 3
+   },
+   "top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 3,
+    "bugs": 3
+   },
+   "kind_and_top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 3,
+    "bugs": 3
+   },
+   "top_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 3,
+    "bugs": 3
+   },
+   "top3_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 3,
+    "bugs": 3
+   }
+  },
+  "poppler__pdftotext": {
+   "reports": 65,
+   "unreadable": 7,
+   "bugs": 1,
+   "kinds_of_call_list": 2,
+   "samecrash": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "kind_and_top_cleaned": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top_as_printed": {
+    "right": 1.0,
+    "found": 1.0,
+    "both": 1.0,
+    "piles": 1,
+    "bugs": 1
+   },
+   "top3_as_printed": {
+    "right": 1.0,
+    "found": 0.939,
+    "both": 0.969,
+    "piles": 2,
+    "bugs": 1
+   }
+  }
+ },
+ "mean": {
+  "programs": 7,
+  "samecrash": {
+   "right": 0.914,
+   "found": 0.967,
+   "both": 0.936,
+   "piles": 32,
+   "bugs": 24
+  },
+  "top_cleaned": {
+   "right": 0.92,
+   "found": 0.928,
+   "both": 0.918,
+   "piles": 35,
+   "bugs": 24
+  },
+  "kind_and_top_cleaned": {
+   "right": 0.911,
+   "found": 0.889,
+   "both": 0.893,
+   "piles": 41,
+   "bugs": 24
+  },
+  "top_as_printed": {
+   "right": 0.92,
+   "found": 0.967,
+   "both": 0.94,
+   "piles": 35,
+   "bugs": 24
+  },
+  "top3_as_printed": {
+   "right": 0.93,
+   "found": 0.847,
+   "both": 0.877,
+   "piles": 46,
+   "bugs": 24
+  }
+ },
+ "mean_more_than_one_bug": {
+  "programs": 4,
+  "samecrash": {
+   "right": 0.85,
+   "found": 0.942,
+   "both": 0.889,
+   "piles": 29,
+   "bugs": 21
+  },
+  "top_cleaned": {
+   "right": 0.86,
+   "found": 0.942,
+   "both": 0.895,
+   "piles": 31,
+   "bugs": 21
+  },
+  "kind_and_top_cleaned": {
+   "right": 0.844,
+   "found": 0.874,
+   "both": 0.853,
+   "piles": 37,
+   "bugs": 21
+  },
+  "top_as_printed": {
+   "right": 0.86,
+   "found": 0.942,
+   "both": 0.895,
+   "piles": 32,
+   "bugs": 21
+  },
+  "top3_as_printed": {
+   "right": 0.877,
+   "found": 0.867,
+   "both": 0.87,
+   "piles": 40,
+   "bugs": 21
+  }
+ }
+}

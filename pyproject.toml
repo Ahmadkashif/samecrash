@@ -1,0 +1,25 @@
+[project]
+name = "samecrash"
+version = "0.1.0"
+description = "Put crash reports that come from the same bug in one pile"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+samecrash = "samecrash.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/samecrash"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
